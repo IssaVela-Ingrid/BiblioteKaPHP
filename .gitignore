@@ -1,0 +1,13 @@
+# Directorio de dependencias de Composer
+/vendor/
+
+# Archivo de configuración de variables de entorno
+.env
+
+# Archivos de la IDE, si los usas
+.idea/
+.vscode/
+
+# Archivos de logs y cache
+/logs/
+/storage/
